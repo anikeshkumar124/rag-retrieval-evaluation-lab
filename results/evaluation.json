@@ -1,0 +1,1332 @@
+{
+  "k": 5,
+  "document_count": 24,
+  "summary": [
+    {
+      "variant": "literal",
+      "method": "bm25",
+      "queries": 14,
+      "precision": 0.2571428571428572,
+      "recall": 0.8095238095238095,
+      "mrr": 1.0,
+      "ndcg": 0.9680982310175288
+    },
+    {
+      "variant": "literal",
+      "method": "tfidf",
+      "queries": 14,
+      "precision": 0.2571428571428572,
+      "recall": 0.8095238095238095,
+      "mrr": 1.0,
+      "ndcg": 0.9680982310175288
+    },
+    {
+      "variant": "literal",
+      "method": "rrf",
+      "queries": 14,
+      "precision": 0.2571428571428572,
+      "recall": 0.8095238095238095,
+      "mrr": 1.0,
+      "ndcg": 0.9680982310175288
+    },
+    {
+      "variant": "paraphrase",
+      "method": "bm25",
+      "queries": 14,
+      "precision": 0.21428571428571427,
+      "recall": 0.630952380952381,
+      "mrr": 0.6964285714285714,
+      "ndcg": 0.6327887920302228
+    },
+    {
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "queries": 14,
+      "precision": 0.21428571428571427,
+      "recall": 0.630952380952381,
+      "mrr": 0.7023809523809524,
+      "ndcg": 0.637740466453552
+    },
+    {
+      "variant": "paraphrase",
+      "method": "rrf",
+      "queries": 14,
+      "precision": 0.21428571428571427,
+      "recall": 0.630952380952381,
+      "mrr": 0.6964285714285714,
+      "ndcg": 0.6327887920302228
+    }
+  ],
+  "comparisons": [
+    {
+      "variant": "literal",
+      "comparison": "tfidf - bm25",
+      "metric": "ndcg",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "variant": "literal",
+      "comparison": "rrf - bm25",
+      "metric": "ndcg",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    {
+      "variant": "paraphrase",
+      "comparison": "tfidf - bm25",
+      "metric": "ndcg",
+      "difference": 0.004951674423329068,
+      "lower": 0.0,
+      "upper": 0.014855023269987203
+    },
+    {
+      "variant": "paraphrase",
+      "comparison": "rrf - bm25",
+      "metric": "ndcg",
+      "difference": 0.0,
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  ],
+  "per_query": [
+    {
+      "query": "q01",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d01",
+        "d06",
+        "d21",
+        "d08",
+        "d02"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9680147827042069
+    },
+    {
+      "query": "q01",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d01",
+        "d21",
+        "d06",
+        "d08",
+        "d02"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9680147827042069
+    },
+    {
+      "query": "q01",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d01",
+        "d06",
+        "d21",
+        "d08",
+        "d02"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.9680147827042069
+    },
+    {
+      "query": "q01",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d01",
+        "d23",
+        "d08",
+        "d21"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q01",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d01",
+        "d23",
+        "d08",
+        "d21"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q01",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d01",
+        "d23",
+        "d08",
+        "d21"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q02",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d02",
+        "d23",
+        "d21",
+        "d08",
+        "d05"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q02",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d02",
+        "d21",
+        "d23",
+        "d08",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q02",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d02",
+        "d21",
+        "d23",
+        "d08",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q02",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q02",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q02",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q03",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d03",
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q03",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d03",
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q03",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d03",
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q03",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d23",
+        "d16",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q03",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d23",
+        "d16",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q03",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d23",
+        "d16",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q04",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d04",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q04",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d04",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q04",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d04",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q04",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d23",
+        "d04",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    {
+      "query": "q04",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d23",
+        "d04",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    {
+      "query": "q04",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d23",
+        "d04",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "ndcg": 0.6309297535714575
+    },
+    {
+      "query": "q05",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d05",
+        "d21",
+        "d08",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q05",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d05",
+        "d21",
+        "d08",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q05",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d05",
+        "d21",
+        "d08",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q05",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d05",
+        "d14",
+        "d13",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q05",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d05",
+        "d14",
+        "d13",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q05",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d05",
+        "d14",
+        "d13",
+        "d02",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q06",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d07",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q06",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d07",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q06",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d07",
+        "d08"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q06",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d01",
+        "d16",
+        "d24",
+        "d14",
+        "d13"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q06",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d01",
+        "d16",
+        "d14",
+        "d24",
+        "d13"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q06",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d01",
+        "d16",
+        "d14",
+        "d24",
+        "d13"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q07",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d08",
+        "d21",
+        "d02",
+        "d05",
+        "d01"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q07",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d08",
+        "d21",
+        "d02",
+        "d01",
+        "d05"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q07",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d08",
+        "d21",
+        "d02",
+        "d01",
+        "d05"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q07",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d21",
+        "d01",
+        "d07",
+        "d08",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "ndcg": 0.43067655807339306
+    },
+    {
+      "query": "q07",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d21",
+        "d01",
+        "d08",
+        "d07",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg": 0.5
+    },
+    {
+      "query": "q07",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d21",
+        "d01",
+        "d07",
+        "d08",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "ndcg": 0.43067655807339306
+    },
+    {
+      "query": "q08",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d09",
+        "d10"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q08",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d09",
+        "d10"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q08",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d09",
+        "d10"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q08",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d10",
+        "d09",
+        "d21",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.7098097413968655
+    },
+    {
+      "query": "q08",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d10",
+        "d09",
+        "d21",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.7098097413968655
+    },
+    {
+      "query": "q08",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d10",
+        "d09",
+        "d21",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 0.7098097413968655
+    },
+    {
+      "query": "q09",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d14",
+        "d13",
+        "d16",
+        "d20",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q09",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d14",
+        "d13",
+        "d20",
+        "d16",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q09",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d14",
+        "d13",
+        "d16",
+        "d20",
+        "d01"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q09",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d13",
+        "d14",
+        "d23",
+        "d19",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q09",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d13",
+        "d14",
+        "d23",
+        "d19",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q09",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d13",
+        "d14",
+        "d23",
+        "d19",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q10",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q10",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q10",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d15"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q10",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d24",
+        "d07",
+        "d01",
+        "d08",
+        "d03"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q10",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d24",
+        "d07",
+        "d01",
+        "d08",
+        "d03"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q10",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d24",
+        "d07",
+        "d01",
+        "d08",
+        "d03"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    {
+      "query": "q11",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d18",
+        "d17"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q11",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d18",
+        "d17"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q11",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d18",
+        "d17"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.9580414003446834
+    },
+    {
+      "query": "q11",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d19",
+        "d12",
+        "d18",
+        "d21"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.3776273968978487
+    },
+    {
+      "query": "q11",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d19",
+        "d12",
+        "d18",
+        "d21"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.3776273968978487
+    },
+    {
+      "query": "q11",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d19",
+        "d12",
+        "d18",
+        "d21"
+      ],
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg": 0.3776273968978487
+    },
+    {
+      "query": "q12",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d20"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q12",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d20"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q12",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d20"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q12",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d20",
+        "d21",
+        "d01",
+        "d15",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q12",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d20",
+        "d21",
+        "d01",
+        "d15",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q12",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d20",
+        "d21",
+        "d01",
+        "d15",
+        "d18"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d22"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d22"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d22"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d22",
+        "d23",
+        "d11",
+        "d10",
+        "d04"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d22",
+        "d23",
+        "d11",
+        "d10",
+        "d04"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q13",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d22",
+        "d23",
+        "d11",
+        "d10",
+        "d04"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0
+    },
+    {
+      "query": "q14",
+      "variant": "literal",
+      "method": "bm25",
+      "ranking": [
+        "d23",
+        "d04",
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q14",
+      "variant": "literal",
+      "method": "tfidf",
+      "ranking": [
+        "d23",
+        "d04",
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q14",
+      "variant": "literal",
+      "method": "rrf",
+      "ranking": [
+        "d23",
+        "d04",
+        "d02"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q14",
+      "variant": "paraphrase",
+      "method": "bm25",
+      "ranking": [
+        "d23",
+        "d12",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q14",
+      "variant": "paraphrase",
+      "method": "tfidf",
+      "ranking": [
+        "d23",
+        "d12",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    },
+    {
+      "query": "q14",
+      "variant": "paraphrase",
+      "method": "rrf",
+      "ranking": [
+        "d23",
+        "d12",
+        "d14",
+        "d13",
+        "d10"
+      ],
+      "precision": 0.2,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "ndcg": 0.9173194127129571
+    }
+  ]
+}
